@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Koba Kiria
-- 👀 I’m interested in Back-end development (.NET Core)
-- 🌱 I’m currently learning WEB.API and SQL
+- 👀 I’m a Back-end development (.NET Core)
+- 🌱 I’m currently working on WEB.API and SQL
 - 💞️ I'm open to collaborating on .NET projects and eager to contribute and learn from fellow developers.
 - 📫 How to reach me? - via my email -kobakiria123@gmail.com or mobile (+995) 571 836677 
 
