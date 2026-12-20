@@ -11,11 +11,11 @@ I build backend systems with **C#, ASP.NET Core and SQL Server**. For two years 
 
 ## Tech stack
 
-**Backend:** C# · .NET · ASP.NET Core · ASP.NET MVC · Web API · REST · LINQ
-**Data:** MS SQL Server · T-SQL · Dapper · Entity Framework
-**Frontend:** JavaScript · jQuery · HTML · CSS
-**Tools:** Git · Azure DevOps · xUnit
-**Also:** Python · Flutter / Dart · AI APIs
+- **Backend:** C# · .NET · ASP.NET Core · ASP.NET MVC · Web API · REST · LINQ
+- **Data:** MS SQL Server · T-SQL · Dapper · Entity Framework
+- **Frontend:** JavaScript · jQuery · HTML · CSS
+- **Tools:** Git · Azure DevOps · xUnit
+- **Also:** Python · Flutter / Dart · AI APIs
 
 ## Contact
 
